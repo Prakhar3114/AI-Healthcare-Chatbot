@@ -52,3 +52,11 @@ This project is for educational purposes only.
 It is not a substitute for professional medical advice.
 
 All data is processed locally or securely via APIs with encryption.
+
+## Contributors
+
+This project was collaboratively developed.
+
+- **Prakhar Garg** – Project Development, Implementation, Integration and Deployment.
+- **Mukul Rajput** – Collaborative Development and Implementation.
+
